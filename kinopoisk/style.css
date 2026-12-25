@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(32, 18, 15, 0.82);
+}
+
+.container{
+    width: 1300px;
+    display: flex;
+    padding: 50px 0;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+#searchInput{
+    width: 500px;
+    padding: 10px 12px;
+    border-radius: 7px;
+    border: none;
+}
+
+#renderYears{
+    width: 200px;
+    padding: 10px 12px;
+    border-radius: 7px;
+    border: none;
+}
+
+#renderPrice{
+    width: 300px;
+    padding: 10px 12px;
+    border-radius: 7px;
+    border: none;
+}
+
+#searchSent{
+    width: 200px;
+    padding: 10px 12px;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    background-color: rgb(225, 55, 55);
+    color: black;
+    font-size: 16px;
+}
+
+#users {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 24px;
+    padding: 30px;
+}
+
+#users > div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px;
+    border: 1px solid grey;
+    border-radius: 12px;
+    color: white;
+    font: 14px Arial, sans-serif;
+    transition: 0.3s;
+}
+
+#users > div:hover {
+    transform: translateY(-8px);
+    box-shadow: 2px brown;
+
+}
+
+#users img {
+    width: 100%;
+    height: 210px;
+    padding: 12px;
+    box-sizing: border-box;
+    object-fit: contain;
+    background: white;
+    border-radius: 10px;
+}
+
+#users p {
+    margin-top: auto;
+    font-size: 20px;
+    color: white;
+}
