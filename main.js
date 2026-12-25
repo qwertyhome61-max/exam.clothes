@@ -5,8 +5,11 @@ let searchSent = document.getElementById("searchSent")
 let users = document.getElementById("users")
 
 async function getUsers() {
+    users.innerHTML = "<h2>Loading...</h2>"
+
     let response = await fetch("https://fakestoreapi.com/products")
     let data = await response.json()
+    users.innerHTML = ""
     console.log(data);
 
     searchInput.addEventListener("input", (e) => {
